@@ -866,7 +866,7 @@ html body #tree .tree-bottom { width: 100%; max-height: none; overflow: visible;
 html body #tree .tree-bottom .cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; max-height: none; overflow: visible; }
 html body #tree .tree-banner h2 { font-family: 'Neucha', cursive; font-size: 44px; }
 
-main [class*="page-hero"] {
+.page-hero {
   max-width: 960px;
   margin: 14px auto 10px;
   padding: 14px 18px;
@@ -876,20 +876,20 @@ main [class*="page-hero"] {
   text-align: center;
 }
 
-main [class*="page-hero"] h1 {
+.page-hero h1 {
   margin: 0 0 6px;
   font-family: 'Neucha', cursive;
   font-size: 34px;
   color: #3d2c1e;
 }
 
-main [class*="page-hero"] p {
+.page-hero p {
   margin: 0;
   font-size: 15px;
   color: #4a3520;
 }
 
-main [class*="quest-note"] {
+.quest-note {
   max-width: 960px;
   margin: 0 auto 14px;
   padding: 10px 16px;
@@ -900,7 +900,7 @@ main [class*="quest-note"] {
   font-size: 14px;
 }
 
-main [class*="map"] {
+.map {
   max-width: 960px;
   margin: 0 auto 20px;
   padding: 10px;
@@ -910,7 +910,7 @@ main [class*="map"] {
   scroll-margin-top: 20px;
 }
 
-main [class*="map"] > img {
+.map > img {
   width: 100%;
   display: block;
   border-radius: 6px;
