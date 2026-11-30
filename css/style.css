@@ -621,4 +621,11 @@ text-shadow:
 .quest-note:hover {
   transform: translateY(-2px);
   filter: brightness(0.97);
+} 
+.treehouse-img {
+  display: block;
+  max-width: 100%
+  height: auto;
+  border-radius: 12px;
+  margin: 12px auto;
 }
