@@ -859,3 +859,8 @@ text-shadow:
   font-weight: bold;
   font-size: 14px;
 }
+
+html body .kingdom#tree { display: block; max-width: 1050px; margin: 0 auto; }
+html body #tree .tree-bottom { width: 100%; max-height: none; overflow: visible; }
+html body #tree .tree-bottom .cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; max-height: none; overflow: visible; }
+html body #tree .tree-banner h2 { font-family: 'Neucha', cursive; font-size: 44px; }
