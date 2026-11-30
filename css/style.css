@@ -865,3 +865,11 @@ html body .kingdom#tree:target { display: block; }
 html body #tree .tree-bottom { width: 100%; max-height: none; overflow: visible; }
 html body #tree .tree-bottom .cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; max-height: none; overflow: visible; }
 html body #tree .tree-banner h2 { font-family: 'Neucha', cursive; font-size: 44px; }
+
+.page-hero, .quest-note, .map { max-width: 960px; margin: 12px auto; padding: 12px 16px; border-radius: 10px; border: 2px solid #7d5d34; }
+.page-hero { background: #f3e2be; text-align: center; }
+.page-hero h1 { margin: 0 0 4px; font-family: 'Neucha', cursive; font-size: 32px; color: #3d2c1e; }
+.page-hero p, .quest-note { margin: 0; font-size: 14px; color: #3d2c1e; }
+.quest-note { background: #9ed9b7; border-color: #4c7c63; }
+.map { padding: 10px; background: #e9d4a6; scroll-margin-top: 20px; }
+.map img { width: 100%; display: block; border-radius: 6px; }
