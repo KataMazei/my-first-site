@@ -624,10 +624,10 @@ text-shadow:
 } 
 .treehouse-img {
   display: block;
-  max-width: 100%
+  width: 100%
+  max-width: 450px;
   height: auto;
-  display: block;
   margin: 16px auto;
   border-radius: 12px;
 }
-}
+
