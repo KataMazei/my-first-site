@@ -67,3 +67,17 @@ html body #tree .tree-bottom .cards { grid-template-columns: repeat(2, 1fr); }
 .character-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
+img[src*="bmo"], img[src*="map"], img[src*="treehouse"] {
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+h1, h2 { text-align: center; }
+p { font-size: 15px; }
+
+.kingdom .cards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.kingdom .card img { height: auto; aspect-ratio: 1; }
