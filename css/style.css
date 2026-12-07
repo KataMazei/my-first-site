@@ -866,3 +866,111 @@ html body #tree .tree-bottom { width: 100%; max-height: none; overflow: visible;
 html body #tree .tree-bottom .cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; max-height: none; overflow: visible; }
 html body #tree .tree-banner h2 { font-family: 'Neucha', cursive; font-size: 44px; }
 
+img, video, iframe {
+  max-width: 100%;
+  height: auto;
+}
+html, body {
+  overflow-x: hidden;
+}
+
+@media (max-width: 900px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+  .characters-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .main-header {
+    flex-direction: column;
+    align-items: center;
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .logo-img {
+    max-height: 48px;
+    width: auto;
+  }
+  .nav-menu {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px 14px;
+  }
+  .nav-menu a {
+    font-size: 15px;
+    padding: 6px 4px;
+  }
+
+  .hero-banner {
+    padding: 28px 16px;
+    text-align: center;
+  }
+  .hero-banner h1 {
+    font-size: 26px;
+    line-height: 1.25;
+  }
+  .hero-banner p {
+    font-size: 15px;
+  }
+  .hero-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .hero-buttons .btn,
+  .btn {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    padding: 12px 16px;
+  }
+
+  .stats-bar {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .stat-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .stat-icon {
+    max-width: 48px;
+  }
+
+  .characters-grid {
+    grid-template-columns: 1fr !important;
+  }
+  .character-card {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .card-image {
+    width: 100%;
+    height: auto;
+  }
+
+  h2 { font-size: 22px; }
+  h3 { font-size: 18px; }
+  p  { font-size: 15px; line-height: 1.5; }
+
+
+  .footer {
+    padding: 16px 12px;
+    text-align: center;
+    font-size: 13px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+  }
+}
