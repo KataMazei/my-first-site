@@ -67,17 +67,28 @@ html body #tree .tree-bottom .cards { grid-template-columns: repeat(2, 1fr); }
 .character-card:last-child:nth-child(odd) {
   grid-column: 1 / -1;
 }
-img[src*="bmo"], img[src*="map"], img[src*="treehouse"] {
-  width: 100%;
-  height: auto;
-  border-radius: 14px;
-}
-h1, h2 { text-align: center; }
-p { font-size: 15px; }
+.ooo-box { padding: 14px; }
+.ooo-box h2 { font-size: 26px; margin: 0 0 6px; }
+.ooo-box p { font-size: 14px; margin: 0; }
 
-.kingdom .cards {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
+.ooo-note {
+  display: flex;
+  align-items: center;
   gap: 10px;
+  padding: 10px;
 }
-.kingdom .card img { height: auto; aspect-ratio: 1; }
+.ooo-note img {
+  width: 56px;
+  height: 56px;
+  flex: none;
+  object-fit: contain;
+}
+.ooo-note p { font-size: 13px; margin: 2px 0 0; }
+
+.ooo-map img { width: 100%; height: auto; }
+.zone {
+  font-size: 10px;
+  line-height: 1.1;
+  padding: 3px 6px;
+  max-width: 90px;
+}
