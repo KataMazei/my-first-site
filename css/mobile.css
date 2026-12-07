@@ -98,3 +98,41 @@ html body #tree .note.right {
 }
 
 html body #tree .tree-info { font-size: 14px; padding: 14px; }
+html body main.container {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 12px !important;
+  box-sizing: border-box;
+}
+html body .ooo-top,
+html body .ooo-box,
+html body .ooo-note,
+html body .ooo-map,
+html body .kingdom,
+html body .kingdom#tree {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  box-sizing: border-box;
+}
+html body .ooo-map img { width: 100%; height: auto; }
+
+html body .ooo-map .zone {
+  font-size: 9px;
+  line-height: 1.1;
+  padding: 3px 6px;
+  max-width: 80px;
+  border-width: 1.5px;
+}
+
+html body #tree .tree-bottom,
+html body #tree .tree-content,
+html body #tree .tree-top {
+  width: 100%;
+  max-width: 100%;
+}
+html body #tree .tree-bottom .cards {
+  grid-template-columns: repeat(2, 1fr);
+  }
