@@ -891,18 +891,4 @@ html body #tree .tree-banner h2 { font-family: 'Neucha', cursive; font-size: 44p
   html body #tree .tree-bottom .cards { grid-template-columns: repeat(2, 1fr); }
   .bottom-head { flex-direction: column; align-items: flex-start; }
 }
-@media (max-width: 700px) {
-  .hero-banner {
-    min-height: 0 !important;
-    height: auto !important;
-    padding: 58vw 16px 24px !important;
-    background-size: 100% auto !important;
-    background-position: top center !important;
-    background-repeat: no-repeat !important;
-    background-color: #2b1d47 !important;
-    text-align: center;
-  }
-  .hero-content { margin: 0 !important; }
-  .hero-banner h1 { font-size: 26px; }
-  .hero-banner p { font-size: 15px; }
-}
+
