@@ -1,136 +1,313 @@
-<!DOCTYPE html >
+<!DOCTYPE html>
 <html lang="ru">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/mobile.css" media="(max-width: 700px)">
-  <title> Время приключений - Фан-сайт</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/mobile.css" media="(max-width: 700px)">
+  <title>Время приключений - Фан-сайт</title>
 </head>
-  <body> 
-    <header class="main-header">
-      <div class="logo">
-        Время Приключений
-      </div> 
-      <nav class="nav-menu">
-        <a href="index.html">Главная</a>
-        <a href="characters.html">Персонажи</a>
-        <a href="#">Факты</a>
-        <a href="#">Создатели</a>
-        <a href="#">(Смотреть)</a>
-      </nav>
-    </header>
-<main class="container">
-  <section class="ooo-top">
-    <div class="ooo-box">
-      <h2>Персонажи</h2>
-      <p>Кликай на любое королевство на карте Земли Ууу, чтобы открыть карточку героев!</p>
-    </div>
-    <div class="ooo-note">
-      <img src="bmo.png" alt="Бимо">
-      <div><b>Заметка искателя приключений:</b><p>Время — это иллюзия, а обед — по расписанию. Выбирай локацию и собирай команду!</p></div>
-    </div>
-  </section>
- <div id="map-top" class="map ooo-map">
-   <img src="map.jpg" alt="Карта Земли Ууу">
-   <a class="zone" style="left:18%; top:28%" href="#ice">Ледяное королевство</a>
-   <a class="zone" style="left:48%; top:34%" href="#candy">Конфетное королевство</a>
-   <a class="zone" style="left:82%; top:17%" href="#lsp">Комковое пространство</a>
-   <a class="zone" style="left:74%; top:44%" href="#hotdog">Королевство Хот-догов</a>
-   <a class="zone" style="left:84%; top:66%" href="#fire">Огненное Королевство</a>
-   <a class="zone" style="left:28%; top:48%" href="#tree">Дом на дереве</a>
-   <a class="zone" style="left:50%; top:76%" href="#cave">Пещера Марселин</a>
- </div> 
-  
-<div class="kingdom" id="ice">
-  <h2>Ледяное королевство</h2>
-  <div class="cards">
-    <div class="card"><p>Снежный Король</p></div>
-    <div class="card"><p>Гюнтер</p></div>
-  </div>
-</div>
+<body> 
+  <header class="main-header">
+    <div class="logo">
+      Время Приключений
+    </div> 
+    <nav class="nav-menu">
+      <a href="index.html">Главная</a>
+      <a href="characters.html">Персонажи</a>
+      <a href="#">Факты</a>
+      <a href="#">Создатели</a>
+      <a href="#">(Смотреть)</a>
+    </nav>
+  </header>
 
-<div class="kingdom" id="candy">
-  <h2>Конфетное королевство</h2>
-  <div class="cards"> 
-    <div class"card"
-      <img src="bub.jpg" alt="Принцесса Бубльгум">
-   <p>Принцесса Бубльгум</p> 
-    </div>
-    <div class="card"><p>Мятный дворецкий</p></div>
-    <div class="card"><p>Банановый стражник</p></div>
-  </div>
-</div>
+  <main class="container">
+    <section class="ooo-top">
+      <div class="ooo-box">
+        <h2>Персонажи</h2>
+        <p>Кликай на любое королевство на карте Земли Ууу, чтобы открыть карточку героев!</p>
+      </div>
+      <div class="ooo-note">
+        <img src="bmo.png" alt="Бимо">
+        <div>
+          <b>Заметка искателя приключений:</b>
+          <p>Время — это иллюзия, а обед — по расписанию. Выбирай локацию и собирай команду!</p>
+        </div>
+      </div>
+    </section>
 
-<div class="kingdom" id="lsp">
-  <h2>Комковое пространство</h2>
-  <div class="cards">
-    <div class="card"><p>Принцесса Комок</p></div>
-  </div>
-</div>
+    <div id="map-top" class="map ooo-map">
+      <img src="map.jpg" alt="Карта Земли Ууу">
+      <a class="zone" style="left:18%; top:28%" href="#ice">Ледяное королевство</a>
+      <a class="zone" style="left:48%; top:34%" href="#candy">Конфетное королевство</a>
+      <a class="zone" style="left:82%; top:17%" href="#lsp">Комковое пространство</a>
+      <a class="zone" style="left:74%; top:44%" href="#hotdog">Королевство Хот-догов</a>
+      <a class="zone" style="left:84%; top:66%" href="#fire">Огненное Королевство</a>
+      <a class="zone" style="left:28%; top:48%" href="#tree">Дом на дереве</a>
+      <a class="zone" style="left:50%; top:76%" href="#cave">Пещера Марселин</a>
+    </div> 
 
-<div class="kingdom" id="hotdog">
-  <h2>Королевство Хот-догов</h2>
-  <div class="cards">
-    <div class="card"><p>Принцесса Хот-дог</p></div>
-  </div>
-</div>
+    <!-- 1. Ледяное королевство -->
+    <div class="kingdom" id="ice">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>❄️ Ледяное королевство</h2>
+          <p>Царство вечной зимы, пингвинов и безумной магии!</p>
+        </div>
+      </div>
 
-<div class="kingdom" id="fire">
-  <h2>Огненное королевство</h2>
-  <div class="cards">
-    <div class="card"><p>Принцесса Пламя</p></div>
-    <div class="card"><p>Король Пламени</p></div>
-    <div class="card"><p>Фламбо</p></div>
-  </div>
-</div>
-<div class="kingdom" id="cave">
-  <h2>Пещера Марселин</h2>
-  <div class="cards">
-    <div class="card"><p>Марселин</p></div>
-  </div>
-</div>
- <div class="kingdom" id="tree">
-  <div class="tree-top">
-   <a href="#" class="tree-back">← Назад к карте</a>
-    <div class="tree-banner">
-      <h2>🏠 Дом на дереве</h2>
-      <p>Дом там, где приключения!</p>
-    </div>
-  </div>
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="icekingdom.jpg" alt="Ледяное королевство">
+          <span class="note left">Осторожно: здесь очень скользко и холодно!</span>
+          <span class="note right">Внутри замка спрятана тайная комната с фанфиками.</span>
+        </div>
 
-  <div class="tree-content">
-    <div class="tree-photo">
-      <img src="treehouse.jpg" alt="Дом на дереве">
-      <span class="note left">Здесь начинаются самые безумные приключения!</span>
-      <span class="note right">Дружба делает обычный день необычным.</span>
+        <div class="tree-info">
+          <h3>🏔️ О локации</h3>
+          <p>Ледяное королевство — заснеженная горная гряда на севере Земли Ууу, созданная магией ледяной короны. В самом центре возвышается огромный замок из остроконечных ледяных пиков.</p>
+          <p>Несмотря на суровый климат, здесь постоянно кипит жизнь: десятки пингвинов убираются в залах, играют на барабанах и терпят бесконечные выходки своего чудаковатого правителя.</p>
+          <div class="quote">«Гюнтер, кто разрешил тебе трогать мои вещи?!» — Снежный Король 🐧</div>
+        </div>
+      </div>
+
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители Ледяного королевства</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+        <div class="cards">
+          <div class="card"><img src="iceking.png" alt="Снежный Король"><p>Снежный Король</p></div>
+          <div class="card"><img src="gunter.png" alt="Гюнтер"><p>Гюнтер</p></div>
+        </div>
+      </div>
     </div>
 
-    <div class="tree-info">
-      <h3>🌳 О локации</h3>
-      <p>Дом на дереве — это дом и база Финна и Джейка. Он находится на окраине Земли Ууу и служит местом для отдыха, планирования приключений и просто весёлого времяпрепровождения.</p>
-      <p>Здесь всегда царит хаос, уют и настоящая дружба. В доме есть множество комнат, секретов и странных предметов, которые появлялись на протяжении всего мультсериала.</p>
-      <div class="quote">«Лучший дом — с лучшим другом!» — Джейк 🐌</div>
-    </div>
-  </div>
+    <!-- 2. Конфетное королевство -->
+    <div class="kingdom" id="candy">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>🍭 Конфетное королевство</h2>
+          <p>Самое сладкое, яркое и научное государство Земли Ууу!</p>
+        </div>
+      </div>
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="candykingdom.jpg" alt="Конфетное королевство">
+          <span class="note left">Стены города сделаны из настоящей карамели и леденцов!</span>
+          <span class="note right">В подземельях замка работает секретная лаборатория.</span>
+        </div>
 
-  <div class="tree-bottom">
-    <div class="bottom-head">
-      <h3>👥 Жители дома на дереве</h3>
-      <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        <div class="tree-info">
+          <h3>🏰 О локации</h3>
+          <p>Конфетное королевство — процветающий город, построенный Принцессой Бубльгум. Почти всё здесь — от зданий до самих жителей — создано из сладостей, выпечки и фруктовых десертов.</p>
+          <p>За милым фасадом и вечными праздниками скрывается строгое наблюдение, передовая наука и армия банановых стражников, готовых защищать покой граждан.</p>
+          <div class="quote">«Наука способна объяснить даже самую странную магию!» — Принцесса Бубльгум 🧪</div>
+        </div>
+      </div>
+
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители Конфетного королевства</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+        <div class="cards"> 
+          <div class="card"><img src="bub.jpg" alt="Принцесса Бубльгум"><p>Принцесса Бубльгум</p></div>
+          <div class="card"><img src="peppermint.png" alt="Мятный дворецкий"><p>Мятный дворецкий</p></div>
+          <div class="card"><img src="banana.png" alt="Банановый стражник"><p>Банановый стражник</p></div>
+        </div>
+      </div>
     </div>
 
-    <div class="cards">
-      <div class="card" onclick="openFinnModal()"><img src="finn.png" alt="Финн"><p>Финн</p></div>
-      <div class="card"><img src="jake.png" alt="Джейк"><p>Джейк</p></div>
-      <div class="card"><img src="bmo.png" alt="Бимо"><p>Бимо</p></div>
-      <div class="card"><img src="snail.png" alt="Улитка"><p>Улитка</p></div>
+    <!-- 3. Комковое пространство -->
+    <div class="kingdom" id="lsp">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>☁️ Комковое пространство</h2>
+          <p>Парящее измерение драмы, звёздной пыли и бугристости!</p>
+        </div>
+      </div>
+
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="lumpy.jpg" alt="Комковое пространство">
+          <span class="note left">Осторожно: один укус — и ты сам станешь комковым!</span>
+          <span class="note right">Попасть сюда можно через волшебный портал в лесу.</span>
+        </div>
+
+        <div class="tree-info">
+          <h3>✨ О локации</h3>
+          <p>Комковое пространство — загадочное парящее измерение, состоящее из фиолетовых облаков и светящихся звёздных холмов. Здесь царит своя атмосфера вечных тусовок и подростковых переживаний.</p>
+          <p>Местные жители обладают уникальной «бугристой» физиологией и считают себя самыми модными и неотразимыми существами во всей мультивселенной.</p>
+          <div class="quote">«О мой Глоб, вы просто не готовы к моей бугристости!» — Принцесса Комок 💅</div>
+        </div>
+      </div>
+
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители Комкового пространства</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+        <div class="cards">
+          <div class="card"><img src="lsp.png" alt="Принцесса Комок"><p>Принцесса Комок</p></div>
+        </div>
+      </div>
     </div>
-  </div>
-</div>
+
+    <!-- 4. Королевство Хот-догов -->
+    <div class="kingdom" id="hotdog">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>🌭 Королевство Хот-догов</h2>
+          <p>Самое добродушное, забавное и неуклюжее королевство!</p>
+        </div>
+      </div>
+
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="hotdogkingdom.jpg" alt="Королевство Хот-догов">
+          <span class="note left">Дома здесь похожи на гигантские булочки с горчицей!</span>
+          <span class="note right">Рыцари Хот-догов очень храбрые, но ужасно рассеянные.</span>
+        </div>
+
+        <div class="tree-info">
+          <h3>🎪 О локации</h3>
+          <p>Королевство Хот-догов расположено на зелёных холмах неподалёку от Конфетного королевства. Местные жители напоминают милых собачек-сосисок в мягких булочках.</p>
+          <p>Хотя рыцари этого королевства постоянно попадают в нелепые переделки и теряются в трёх соснах, их верность своей принцессе и оптимизм не знают границ.</p>
+          <div class="quote">«Рыцари, в атаку! Ой, подождите, я застрял в заборе...» — Принцесса Хот-дог 🐾</div>
+        </div>
+      </div>
+
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители Королевства Хот-догов</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+        <div class="cards">
+          <div class="card"><img src="hotdog.png" alt="Принцесса Хот-дог"><p>Принцесса Хот-дог</p></div>
+        </div>
+      </div>
     </div>
-</div>
-  
+
+    <!-- 5. Огненное королевство -->
+    <div class="kingdom" id="fire">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>🔥 Огненное королевство</h2>
+          <p>Пылающая империя лавы, жара и бурных эмоций!</p>
+        </div>
+      </div>
+
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="firekingdom.jpg" alt="Огненное королевство">
+          <span class="note left">Без защитного зелья сюда лучше не заходить!</span>
+          <span class="note right">Здесь даже реки текут из раскалённой магмы.</span>
+        </div>
+
+        <div class="tree-info">
+          <h3>🌋 О локации</h3>
+          <p>Огненное королевство раскинулось в вулканических пустошах Земли Ууу. Его величественные дворцы из тёмного камня и золота озаряются потоками кипящей лавы.</p>
+          <p>Жители королевства состоят из чистого пламени — их температура и сила напрямую зависят от настроения, а дворцовые интриги здесь горячее самого солнца.</p>
+          <div class="quote">«Я сама решаю, каким будет моё пламя!» — Принцесса Пламя 🔥</div>
+        </div>
+      </div>
+
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители Огненного королевства</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+        <div class="cards">
+          <div class="card"><img src="flameprincess.png" alt="Принцесса Пламя"><p>Принцесса Пламя</p></div>
+          <div class="card"><img src="flameking.png" alt="Король Пламени"><p>Король Пламени</p></div>
+          <div class="card"><img src="flambo.png" alt="Фламбо"><p>Фламбо</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6. Пещера Марселин -->
+    <div class="kingdom" id="cave">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>🎸 Пещера Марселин</h2>
+          <p>Уютное убежище Королевы Вампиров в скалистом ущелье!</p>
+        </div>
+      </div>
+
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="marcelinecave.jpg" alt="Пещера Марселин">
+          <span class="note left">Ночью отсюда доносятся лучшие рок-риффы в Ууу!</span>
+          <span class="note right">Внутри есть всё: от студии звукозаписи до старых фотоальбомов.</span>
+        </div>
+
+        <div class="tree-info">
+          <h3>🦇 О локации</h3>
+          <p>Внутри глубокой мрачной пещеры скрывается на удивление стильный и современный дом Марселин. Солнечный свет сюда почти не проникает, поэтому здесь всегда царит приятный полумрак.</p>
+          <p>В доме полно музыкальных инструментов, включая легендарную бас-гитару, сделанную из семейного боевого топора, а на стенах хранятся воспоминания о тысячелетней жизни.</p>
+          <div class="quote">«Я не злая, я просто люблю красный цвет... и хорошую музыку.» — Марселин 🎶</div>
+        </div>
+      </div>
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители пещеры</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+        <div class="cards">
+          <div class="card"><img src="marceline.png" alt="Марселин"><p>Марселин</p></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7. Дом на дереве -->
+    <div class="kingdom" id="tree">
+      <div class="tree-top">
+        <a href="#map-top" class="tree-back">← Назад к карте</a>
+        <div class="tree-banner">
+          <h2>🏠 Дом на дереве</h2>
+          <p>Дом там, где приключения!</p>
+        </div>
+      </div>
+
+      <div class="tree-content">
+        <div class="tree-photo">
+          <img src="treehouse.jpg" alt="Дом на дереве">
+          <span class="note left">Здесь начинаются самые безумные приключения!</span>
+          <span class="note right">Дружба делает обычный день необычным.</span>
+        </div>
+
+        <div class="tree-info">
+          <h3>🌳 О локации</h3>
+          <p>Дом на дереве — это дом и база Финна и Джейка. Он находится на окраине Земли Ууу и служит местом для отдыха, планирования приключений и просто весёлого времяпрепровождения.</p>
+          <p>Здесь всегда царит хаос, уют и настоящая дружба. В доме есть множество комнат, секретов и странных предметов, которые появлялись на протяжении всего мультсериала.</p>
+          <div class="quote">«Лучший дом — с лучшим другом!» — Джейк 🐌</div>
+        </div>
+      </div>
+
+      <div class="tree-bottom">
+        <div class="bottom-head">
+          <h3>👥 Жители дома на дереве</h3>
+          <span>Выбери персонажа, чтобы узнать больше! ↙</span>
+        </div>
+
+        <div class="cards">
+          <div class="card" onclick="openFinnModal()"><img src="finn.png" alt="Финн"><p>Финн</p></div>
+          <div class="card"><img src="jake.png" alt="Джейк"><p>Джейк</p></div>
+          <div class="card"><img src="bmo.png" alt="Бимо"><p>Бимо</p></div>
+          <div class="card"><img src="snail.png" alt="Улитка"><p>Улитка</p></div>
+        </div>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
        
         
         
