@@ -912,4 +912,241 @@ html body #tree .tree-banner h2 { font-family: 'Neucha', cursive; font-size: 44p
   text-align: center;
   text-decoration: none;
   color: #1f2b4a;
+} 
+/* ===== КАРТОЧКИ ВСЕХ КОРОЛЕВСТВ ===== */
+.kingdom {
+  display: none;
+  max-width: 1050px;
+  margin: 24px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  color: #3d2c1e;
+  scroll-margin-top: 20px;
+}
+
+.kingdom:target {
+  display: block;
+}
+
+/* Шапка локации и баннер */
+.tree-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  margin-bottom: 20px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.tree-back {
+  position: absolute;
+  left: 0;
+  background: #ead7ae;
+  border: 2px solid #7d5d34;
+  border-radius: 8px;
+  padding: 8px 14px;
+  color: #3d2c1e;
+  font-weight: bold;
+  text-decoration: none;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.tree-back:hover {
+  background: #ffd166;
+  transform: translateX(-3px);
+}
+
+.tree-banner {
+  background: #efe0bd;
+  border: 3px solid #7d5d34;
+  border-radius: 10px;
+  padding: 12px 45px;
+  text-align: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.tree-banner h2 {
+  margin: 0;
+  font-family: 'Neucha', cursive;
+  font-size: 42px;
+}
+
+.tree-banner p {
+  margin: 4px 0 0;
+  font-size: 14px;
+  color: #6b5235;
+}
+
+/* Основной блок: фото + описание */
+.tree-content {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 20px;
+  align-items: stretch;
+}
+
+.tree-photo {
+  position: relative;
+  flex: 1.8;
+  background: #efe0bd;
+  border: 3px solid #7d5d34;
+  border-radius: 10px;
+  padding: 8px;
+  overflow: hidden;
+}
+
+.tree-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  max-height: 360px;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.tree-photo .note {
+  position: absolute;
+  max-width: 165px;
+  background: rgba(245, 232, 199, 0.95);
+  border: 2px solid #8a6d43;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: bold;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.tree-photo .note.left {
+  left: 16px;
+  top: 18px;
+  transform: rotate(-4deg);
+}
+
+.tree-photo .note.right {
+  right: 16px;
+  bottom: 18px;
+  transform: rotate(4deg);
+}
+
+.tree-info {
+  flex: 1;
+  background: #efe0bd;
+  border: 3px solid #7d5d34;
+  border-radius: 10px;
+  padding: 16px;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+.tree-info h3 {
+  margin-top: 0;
+}
+
+.tree-info .quote {
+  margin-top: 12px;
+  background: #e4cfa3;
+  border: 2px solid #8a6d43;
+  border-radius: 8px;
+  padding: 10px;
+  font-style: italic;
+  font-weight: bold;
+  transform: rotate(-2deg);
+}
+
+/* Нижняя панель с жителями */
+.tree-bottom {
+  background: #efe0bd;
+  border: 3px solid #7d5d34;
+  border-radius: 10px;
+  padding: 16px;
+}
+
+.bottom-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.bottom-head h3 {
+  margin: 0;
+}
+
+.kingdom .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
+  gap: 12px;
+}
+
+.kingdom .card {
+  background: #f8eed8;
+  border: 2px solid #7d5d34;
+  border-radius: 8px;
+  padding: 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.15s ease;
+}
+
+.kingdom .card:hover {
+  transform: translateY(-4px);
+}
+
+.kingdom .card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 6px;
+  display: block;
+}
+
+.kingdom .card p {
+  margin: 6px 0 0;
+  font-weight: bold;
+  font-size: 14px;
+  color: #3d2c1e;
+}
+
+/* Лёгкие цветовые акценты баннеров под каждое королевство */
+#ice .tree-banner { background: #dceeff; }
+#candy .tree-banner { background: #ffd6e7; }
+#lsp .tree-banner { background: #ead7ff; }
+#hotdog .tree-banner { background: #ffe5c2; }
+#fire .tree-banner { background: #ffd2c2; }
+#cave .tree-banner { background: #d9d2f5; }
+#tree .tree-banner { background: #d8f3dc; }
+
+@media (max-width: 700px) {
+  .tree-top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .tree-back {
+    position: static;
+  }
+
+  .tree-banner {
+    width: 100%;
+    padding: 12px 16px;
+    box-sizing: border-box;
+  }
+
+  .tree-banner h2 {
+    font-size: 30px;
+  }
+
+  .tree-content {
+    flex-direction: column;
+  }
+  .tree-photo .note {
+    position: static;
+    max-width: none;
+    transform: none;
+    margin-top: 8px;
+  }
 }
