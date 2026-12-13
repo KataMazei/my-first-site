@@ -891,7 +891,7 @@ footer {
 body.page-characters{
   animation:none;
   background:
-    linear-gradient(rgba(255,238,205,.40), rgba(255,238,205,.40)),
+    linear-gradient(rgba(255,238,205,.08), rgba(255,238,205,.08)),
     url("../table.jpg") center / cover no-repeat fixed;
   background-color:#b98a5a;
 }
