@@ -1356,3 +1356,48 @@ body .cr-banner p{ font-size:15px; }
 .cr-card img{ display:block; width:100%; height:200px; object-fit:cover; object-position:center 20%; }
 .voice img{ display:block; width:100px; height:100px; margin:0 auto 10px; border-radius:50%; object-fit:cover; }
 .photo .ph{ display:none; }
+/* ===== Страница «Смотреть» ===== */
+body.page-watch{
+  background:linear-gradient(135deg,#7fd6ff,#b9a6ff 50%,#ffb3d9) fixed;
+  animation:none;
+  font-family:'Poppins',sans-serif;
+}
+.wt-banner{
+  margin:20px auto 20px; padding:22px 30px; text-align:center;
+  background:rgba(35,22,12,.78); border:2px solid #c9a24a;
+  border-radius:24px; box-shadow:0 8px 24px rgba(0,0,0,.55);
+}
+.wt-banner h1{
+  margin:0 0 8px; font-size:38px; color:#ffe9a8;
+  text-shadow:0 0 8px rgba(255,200,80,.9),0 0 20px rgba(255,170,40,.6),0 2px 3px rgba(0,0,0,.8);
+}
+.wt-banner p{ margin:0; font-size:16px; color:#f3e3c3; }
+
+.wt-box{
+  max-width:760px; margin:0 auto 24px; padding:26px 30px; text-align:center;
+  background:#fffaf0; border-radius:20px; box-shadow:0 12px 26px rgba(60,40,120,.25);
+}
+.wt-box h2{ margin:0 0 10px; font-size:26px; color:#1a2a44; }
+.wt-box p{ margin:0 0 20px; line-height:1.5; }
+.wt-buttons{ display:flex; justify-content:center; gap:14px; flex-wrap:wrap; }
+.wt-btn{
+  padding:12px 28px; font-weight:700; text-decoration:none;
+  color:#fff; background:#ff5fa2; border-radius:14px;
+  box-shadow:0 5px 0 #c93d7d; transition:transform .15s;
+}
+.wt-btn:hover{ transform:translateY(-3px); }
+.wt-btn.back{ background:#2bb7ff; box-shadow:0 5px 0 #1a86bd; }
+
+.wt-gallery{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:18px;
+  max-width:760px; margin:0 auto 30px;
+}
+.wt-photo{
+  position:relative; height:170px; overflow:hidden; border-radius:16px;
+  display:flex; align-items:center; justify-content:center;
+  color:#fff; font-weight:700; box-shadow:0 10px 22px rgba(60,40,120,.25);
+  background:linear-gradient(135deg,#ffd23f,#ff5fa2);
+}
+.wt-photo:nth-child(2){ background:linear-gradient(135deg,#2bb7ff,#5bd62f); }
+.wt-photo:nth-child(3){ background:linear-gradient(135deg,#8a5cf6,#ff5fa2); }
+.wt-photo img{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
