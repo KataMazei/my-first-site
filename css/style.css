@@ -885,4 +885,40 @@ footer {
     font-size:17px;
     color:#2f3f58;
 }
+/* Стол только на странице персонажей */
+body.page-characters{
+  animation:none;
+  background:
+    repeating-linear-gradient(90deg, rgba(0,0,0,.07) 0 2px, transparent 2px 90px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 7px),
+    linear-gradient(180deg, #8a5a33, #6b4425);
+  background-attachment:fixed;
+}
 
+/* Карта лежит на столе */
+body.page-characters .ooo-map{
+  border:none;
+  transform:rotate(-0.8deg);
+  box-shadow:0 18px 35px rgba(0,0,0,.45), 0 4px 8px rgba(0,0,0,.3);
+}
+
+/* Метки слегка подпрыгивают */
+body.page-characters .zone{
+  animation:bob 3s ease-in-out infinite;
+}
+body.page-characters .zone:nth-of-type(2n){ animation-delay:-1s; }
+body.page-characters .zone:nth-of-type(3n){ animation-delay:-2s; }
+
+@keyframes bob{
+  0%,100%{ margin-top:0; }
+  50%{ margin-top:-6px; }
+}
+
+/* BMO покачивается */
+.hero-bmo{
+  animation:wiggle 4s ease-in-out infinite;
+}
+@keyframes wiggle{
+  0%,100%{ transform:rotate(-2deg); }
+  50%{ transform:rotate(2deg); }
+}
