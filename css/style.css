@@ -870,6 +870,24 @@ footer {
     pointer-events:none;
 
     z-index:1;
-}
+} 
+.hero-overlay{
+    position:relative;
+    z-index:2;
 
+    text-align:center;
+    padding:20px;
+}
+.hero-overlay h1{
+    font-size:38px;
+    margin:0 0 10px;
+
+    color:#1a2a44;
+
+    text-shadow:none;
+}
+.hero-overlay p{
+    font-size:17px;
+    color:#2f3f58;
+}
 
