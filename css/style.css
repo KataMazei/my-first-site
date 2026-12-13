@@ -428,7 +428,7 @@ footer {
 }
 
 .ooo-map {
-  border: 6px solid var(--wood);
+  border: none;
   border-radius: 12px;
   overflow: hidden;
 }
