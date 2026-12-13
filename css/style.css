@@ -297,11 +297,12 @@ footer {
   box-shadow: var(--hard-shadow);
 }
 
-.character-card:hover {
-  transform: translate(-3px, -3px);
-  box-shadow: 9px 9px 0 var(--ink);
-}
+.character-card:hover{
+    transform:translateY(-8px);
 
+    box-shadow:
+        0 12px 25px rgba(0,0,0,.18);
+}
 .about {
   margin: 40px 0;
   padding: 25px 20px;
