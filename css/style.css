@@ -891,15 +891,9 @@ footer {
 body.page-characters{
   animation:none;
   background:
-    radial-gradient(ellipse at 20% 15%, rgba(255,220,160,.22), transparent 45%),
-    radial-gradient(ellipse at 80% 70%, rgba(255,200,130,.12), transparent 40%),
-    radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.55) 100%),
-    repeating-linear-gradient(97deg, transparent 0 140px, rgba(0,0,0,.18) 140px 142px),
-    repeating-linear-gradient(8deg, rgba(255,255,255,.05) 0 1px, transparent 1px 11px),
-    repeating-linear-gradient(-34deg, transparent 0 230px, rgba(255,230,190,.10) 230px 231px),
-    repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 3px, rgba(120,70,30,.08) 3px 9px),
-    linear-gradient(180deg, #5a3a1f, #3b2412);
-  background-attachment:fixed;
+    linear-gradient(rgba(255,238,205,.40), rgba(255,238,205,.40)),
+    url("../table.jpg") center / cover no-repeat fixed;
+  background-color:#b98a5a;
 }
 body.page-characters .ooo-map{
   border:none;
