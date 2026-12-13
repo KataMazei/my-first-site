@@ -684,4 +684,68 @@ footer {
   }
 
   #tree .cards { grid-template-columns: repeat(2, 1fr); }
+} 
+.page-hero{
+    text-align:center;
+    margin-top:40px;
+    margin-bottom:40px;
+}
+
+.page-hero h1{
+    font-size:48px;
+    color:var(--ink);
+    margin:15px 0;
+}
+
+.facts-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+    margin-bottom:50px;
+}
+
+.fact-card{
+    background:var(--white);
+    border:3px solid var(--ink);
+    border-radius:var(--radius);
+    box-shadow:var(--hard-shadow);
+    padding:20px;
+    text-align:center;
+    transition:0.2s;
+}
+
+.fact-card:hover{
+    transform:translate(-3px,-3px);
+    box-shadow:9px 9px 0 var(--ink);
+}
+
+.fact-emoji{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.fact-card h3{
+    color:var(--ink);
+    margin-bottom:10px;
+}
+
+.fact-card p{
+    line-height:1.6;
+}
+
+.nav-menu a[href="facts.html"]{
+    text-decoration:underline;
+    color:#fff;
+}
+
+@media (max-width:700px){
+
+    .page-hero h1{
+        font-size:36px;
+    }
+
+    .facts-grid{
+        grid-template-columns:1fr;
+    }
+
 }
