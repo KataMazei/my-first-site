@@ -679,7 +679,6 @@ footer {
     transform: none;
   }
 
-  #tree .cards { grid-template-columns: repeat(2, 1fr); }
 } 
 
 .page-hero{
