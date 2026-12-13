@@ -890,4 +890,22 @@ footer {
     font-size:17px;
     color:#2f3f58;
 }
+.ooo-top .ooo-box {
+  background: var(--parchment) !important;
+  border: 3px solid var(--wood) !important;
+  border-radius: 10px !important;
+}
 
+.ooo-top .ooo-note {
+  display: flex !important;
+  align-items: center;
+  gap: 14px;
+  background: #cfeec9 !important;
+}
+
+.ooo-top .ooo-note img {
+  width: 70px !important;
+  height: 70px !important;
+  object-fit: contain !important;
+  flex: none;
+}
