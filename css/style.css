@@ -850,4 +850,18 @@ footer {
 
     box-shadow:
         0 8px 20px rgba(0,0,0,.08);
+} 
+.hero-bmo{
+    position:absolute;
+
+    right:30px;
+    top:50%;
+
+    transform:translateY(-50%);
+
+    height:120px;
+
+    opacity:0.18;
+
+    pointer-events:none;
 }
