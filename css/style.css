@@ -13,7 +13,7 @@
   --wood-text: #3d2c1e;
 
   --radius: 16px;
-  --hard-shadow: 6px 6px 0 var(--ink);
+  --hard-shadow: 0 8px 20px rgba(0,0,0,0.15);
 }
 
 * { box-sizing: border-box; }
@@ -470,7 +470,6 @@ footer {
 
 .kingdom:target { display: block; }
 
-/* Шапка */
 .tree-top {
   position: relative;
   display: flex;
@@ -685,6 +684,7 @@ footer {
 
   #tree .cards { grid-template-columns: repeat(2, 1fr); }
 } 
+
 .page-hero{
     text-align:center;
     margin-top:40px;
@@ -693,10 +693,21 @@ footer {
 
 .page-hero h1{
     font-size:48px;
-    color:var(--ink);
-    margin:15px 0;
-}
+    font-weight:800;
 
+    background:linear-gradient(
+        90deg,
+        #00a3e0,
+        #48c728
+    );
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+
+    margin-bottom:15px;
+
+    font-family:"Segoe UI", Arial, sans-serif;
+}
 .page-hero{
     text-align:center;
     margin:30px 0 40px;
@@ -786,4 +797,37 @@ footer {
         grid-template-columns:1fr;
     }
 
+} 
+.fact-card{
+    position: relative;
+    overflow: hidden;
+}
+
+.fact-card::before{
+    content:"";
+    position:absolute;
+    top:0;
+    left:-120%;
+    width:60%;
+    height:100%;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(255,255,255,.6),
+        transparent
+    );
+
+    transition:.7s;
+}
+
+.fact-card:hover::before{
+    left:150%;
+} 
+.fact-card img{
+    transition:0.4s;
+}
+
+.fact-card:hover img{
+    transform:scale(1.08);
 }
