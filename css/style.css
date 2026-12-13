@@ -619,9 +619,11 @@ footer {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(135px, 1fr));
   gap: 12px;
+  justify-content: start;
 }
 
-.kingdom .card {
+.kingdom .card { 
+  max-width:170 px;
   padding: 8px;
   text-align: center;
   background: var(--parchment-light);
