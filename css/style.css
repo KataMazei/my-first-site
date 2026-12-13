@@ -856,15 +856,18 @@ footer {
     box-shadow:0 6px 16px rgba(0,0,0,.08);
 }
 .hero-bmo{
-    position:absolute;
-    left:-20px;
-    top:50%;
-    transform:translateY(-50%);
-    width:220px;
-    height:auto;
-    opacity:0.15;
-    pointer-events:none;
-    z-index:1;
+  flex:none;
+  width:170px;
+  height:110px;
+  object-fit:cover;
+  border-radius:16px;
+  border:3px solid #c9a24a;
+  box-shadow:0 4px 12px rgba(0,0,0,.5);
+  animation:wiggle 4s ease-in-out infinite;
+}
+@keyframes wiggle{
+  0%,100%{ transform:rotate(-2deg); }
+  50%{ transform:rotate(2deg); }
 }
 .hero-overlay{
     position:relative;
@@ -885,24 +888,25 @@ footer {
     font-size:17px;
     color:#2f3f58;
 }
-/* Стол только на странице персонажей */
 body.page-characters{
   animation:none;
   background:
-    repeating-linear-gradient(90deg, rgba(0,0,0,.07) 0 2px, transparent 2px 90px),
-    repeating-linear-gradient(0deg, rgba(255,255,255,.04) 0 1px, transparent 1px 7px),
-    linear-gradient(180deg, #8a5a33, #6b4425);
+    radial-gradient(ellipse at 20% 15%, rgba(255,220,160,.22), transparent 45%),
+    radial-gradient(ellipse at 80% 70%, rgba(255,200,130,.12), transparent 40%),
+    radial-gradient(ellipse at center, transparent 45%, rgba(0,0,0,.55) 100%),
+    repeating-linear-gradient(97deg, transparent 0 140px, rgba(0,0,0,.18) 140px 142px),
+    repeating-linear-gradient(8deg, rgba(255,255,255,.05) 0 1px, transparent 1px 11px),
+    repeating-linear-gradient(-34deg, transparent 0 230px, rgba(255,230,190,.10) 230px 231px),
+    repeating-linear-gradient(90deg, rgba(0,0,0,.10) 0 3px, rgba(120,70,30,.08) 3px 9px),
+    linear-gradient(180deg, #5a3a1f, #3b2412);
   background-attachment:fixed;
 }
-
-/* Карта лежит на столе */
 body.page-characters .ooo-map{
   border:none;
   transform:rotate(-0.8deg);
   box-shadow:0 18px 35px rgba(0,0,0,.45), 0 4px 8px rgba(0,0,0,.3);
 }
 
-/* Метки слегка подпрыгивают */
 body.page-characters .zone{
   animation:bob 3s ease-in-out infinite;
 }
@@ -914,11 +918,27 @@ body.page-characters .zone:nth-of-type(3n){ animation-delay:-2s; }
   50%{ margin-top:-6px; }
 }
 
-/* BMO покачивается */
 .hero-bmo{
   animation:wiggle 4s ease-in-out infinite;
 }
 @keyframes wiggle{
   0%,100%{ transform:rotate(-2deg); }
   50%{ transform:rotate(2deg); }
+}
+.characters-hero{
+  background:rgba(35,22,12,.78);
+  border:2px solid #c9a24a;
+  box-shadow:0 8px 24px rgba(0,0,0,.55);
+}
+
+.hero-overlay h1{
+  color:#ffe9a8;
+  text-shadow:
+    0 0 8px rgba(255,200,80,.9),
+    0 0 20px rgba(255,170,40,.6),
+    0 2px 3px rgba(0,0,0,.8);
+}
+
+.hero-overlay p{
+  color:#f3e3c3;
 }
