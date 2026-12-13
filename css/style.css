@@ -387,11 +387,11 @@ footer {
 }
 
 .ooo-box h2 {
-  margin: 0 0 8px;
-  font-family: 'Poppins', sans-serif;
-  font-size: 44px;
+  font-family:'Poppins', sans-serif;
+  font-size:36px;
+  font-weight:700;
+  color:#1a2a44;
 }
-
 .ooo-box p {
   margin: 0;
   font-size: 15px;
@@ -460,14 +460,11 @@ footer {
 
 
 .kingdom {
-  display: none;
-  max-width: 1050px;
-  margin: 24px auto;
-  padding: 20px;
-  font-family: 'Poppins', sans-serif;
-  color: var(--wood-text);
-  scroll-margin-top: 20px;
+  display:none;
+  max-width:1050px;
+  margin:10px auto 20px;
 }
+
 
 .kingdom:target { display: block; }
 
@@ -509,12 +506,11 @@ footer {
 }
 
 .tree-banner h2 {
-  margin: 0;
-  font-family: 'Poppins', sans-serif;
-  font-size: 42px;
-  color: inherit;
+  font-family:'Poppins', sans-serif;
+  font-size:32px;
+  font-weight:700;
+  color:#1a2a44;
 }
-
 .tree-banner p {
   margin: 4px 0 0;
   font-size: 14px;
