@@ -623,7 +623,7 @@ footer {
 }
 
 .kingdom .card { 
-  max-width:170 px;
+  max-width:170px;
   padding: 8px;
   text-align: center;
   background: var(--parchment-light);
