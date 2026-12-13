@@ -839,20 +839,6 @@ footer {
     justify-content:center;
     box-shadow:0 6px 16px rgba(0,0,0,.08);
 }
-
-    border-radius:24px;
-
-    display:flex;
-    align-items:center;
-    justify-content:center;
-
-    overflow:hidden;
-
-    box-shadow:
-        0 8px 20px rgba(0,0,0,.08);
-} 
-
-
 .hero-bmo{
     position:absolute;
     left:-20px;
