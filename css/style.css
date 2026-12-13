@@ -697,51 +697,89 @@ footer {
     margin:15px 0;
 }
 
-.facts-grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
-    gap:25px;
-    margin-bottom:50px;
+.page-hero{
+    text-align:center;
+    margin:30px 0 40px;
 }
 
+.page-hero h1{
+    font-family: Arial, sans-serif;
+    font-size:42px;
+    color:#1a2a44;
+    margin-bottom:15px;
+}
+
+.hero-subtitle{
+    max-width:700px;
+    margin:0 auto;
+    background:white;
+    padding:15px;
+    border-radius:12px;
+    box-shadow:0 2px 8px rgba(0,0,0,.1);
+    font-family: Arial, sans-serif;
+}
+
+.badge-algebro{
+    display:none;
+}
+
+/* Сетка */
+
+.facts-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+    margin-bottom:60px;
+}
+
+/* Карточки */
+
 .fact-card{
-    background:var(--white);
+    overflow:hidden;
+    background:white;
     border:3px solid var(--ink);
-    border-radius:var(--radius);
+    border-radius:16px;
     box-shadow:var(--hard-shadow);
-    padding:20px;
-    text-align:center;
     transition:0.2s;
 }
 
 .fact-card:hover{
-    transform:translate(-3px,-3px);
-    box-shadow:9px 9px 0 var(--ink);
+    transform:translateY(-5px);
 }
 
-.fact-emoji{
-    font-size:50px;
-    margin-bottom:10px;
+.fact-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
 }
 
-.fact-card h3{
+.fact-content{
+    padding:20px;
+}
+
+.fact-content h3{
+    margin-top:0;
     color:var(--ink);
-    margin-bottom:10px;
+    font-size:24px;
+    font-family: Arial,sans-serif;
 }
 
-.fact-card p{
+.fact-content p{
     line-height:1.6;
+    font-size:16px;
 }
+
+/* активная ссылка */
 
 .nav-menu a[href="facts.html"]{
     text-decoration:underline;
-    color:#fff;
 }
 
-@media (max-width:700px){
+@media(max-width:700px){
 
     .page-hero h1{
-        font-size:36px;
+        font-size:32px;
     }
 
     .facts-grid{
